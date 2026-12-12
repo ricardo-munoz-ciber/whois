@@ -1,0 +1,13 @@
+{
+  "name": "simplecerts-whois",
+  "version": "1.0.0",
+  "description": "Servicio WHOIS de SimpleCerts: devuelve la fecha de registro de un dominio",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
